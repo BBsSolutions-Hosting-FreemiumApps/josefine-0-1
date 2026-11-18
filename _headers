@@ -3,3 +3,6 @@
 # Let op: GitHub Pages negeert dit bestand; productie draait op Cloudflare Pages.
 https://:project.pages.dev/*
   X-Robots-Tag: noindex, nofollow
+# Het aangeleverde bron-artifact is geen site-pagina en mag niet geïndexeerd worden.
+/Josefine_s_19-11-2026.html
+  X-Robots-Tag: noindex, nofollow

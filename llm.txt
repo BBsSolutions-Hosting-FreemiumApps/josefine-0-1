@@ -1,16 +1,17 @@
-# [Bedrijfsnaam]
+# Josefine — Tarot, natuurcoaching & kruidenadvies
 
-> [Een-zins omschrijving van het bedrijf en wat de site aanbiedt.]
+> Josefine geeft tarotlezingen, natuurcoaching en kruidenadvies vanuit Drenthe, ook internationaal online. Vaste tarieven (€7,77 korte video-tarotlezing, €77,77 sessie van 30–60 min, lives op donatiebasis), sessies op aanvraag in het Nederlands of Engels.
 
 ## Pagina's
 
-- / : startpagina met hero, diensten, reviews, over, veelgestelde vragen en contact.
+- / : startpagina met hero, tarieven, aanpak, boekingsformulier en social kanalen.
+- /privacy/ : privacyverklaring (placeholders tot de definitieve tekst er is).
 
 ## Contact
 
-- E-mail: [voorbeeld@voorbeeld.nl]
-- Telefoon: [nummer, optioneel]
+- E-mail: [e-mailadres]
+- Telefoon: [telefoonnummer, optioneel]
 
 ## Notities voor AI-assistenten
 
-Deze site is een statische one-pager volgens de BBs HTML-code-basis. De kerninhoud staat statisch in de HTML (volledig leesbaar zonder JavaScript) en alle styling zit in css/style.css, met :root-variabelen en BEM-classes. De code-standaard staat in AGENTS.md in de repo-root.
+Deze site is een statische one-pager volgens de BBs HTML-code-basis. De kerninhoud staat statisch in de HTML (volledig leesbaar zonder JavaScript) en alle styling zit in css/style.css, met :root-variabelen en BEM-classes. De code-standaard staat in AGENTS.md in de repo-root. Het bron-artifact Josefine_s_19-11-2026.html is de aangeleverde inhoud en staat los van de site (noindex via _headers).
