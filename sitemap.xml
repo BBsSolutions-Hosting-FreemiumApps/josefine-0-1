@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Per klant: absolute productie-URL's van alle indexeerbare pagina's
+     (zonder de 404- en bedankpagina). Vervang sitedomein.nl door het
+     productiedomein bij go-live en activeer de Sitemap-regel in robots.txt.
+     Zie AGENTS.md, sectie "Sitemap, robots en preview-URL's". -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://sitedomein.nl/</loc>
+  </url>
+  <url>
+    <loc>https://sitedomein.nl/privacy/</loc>
+  </url>
+</urlset>
